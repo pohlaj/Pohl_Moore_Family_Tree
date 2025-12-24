@@ -1,0 +1,1103 @@
+﻿0 HEAD
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 SOUR ANCESTRIS
+2 VERS 13.0.13836
+2 NAME Ancestris
+2 CORP Ancestris Team
+3 ADDR https://www.ancestris.org
+1 DEST ANY
+1 DATE 23 DEC 2025
+2 TIME 18:35:19
+1 SUBM @B00001@
+1 FILE FamilyTree.ged
+1 CHAR UTF-8
+1 PLAC
+2 FORM Hamlet, City, City_Code, County, State, Country
+1 NOTE This genealogy has been created with Ancestris on 11/11/25, 7:55 PM.
+0 @B00001@ SUBM
+0 @I00001@ INDI
+1 NAME Andrew /POHL/
+2 GIVN Andrew
+2 SURN POHL
+1 SEX M
+1 BIRT
+2 DATE 16 APR 2001
+2 PLAC , Saratoga Springs, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.08313
+4 LONG W73.78457
+2 NOTE @N00001@
+1 FAMC @F00001@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 22:21:50
+0 @N00001@ NOTE Me lol
+1 CONT
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 19:56:13
+0 @N00002@ NOTE N00009+N00011=Buried Same Location
+1 CONT
+1 REFN Non_Duplicates
+1 _VALID Y
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:39:04
+0 @I00002@ INDI
+1 NAME Andrew /POHL/
+2 GIVN Andrew
+2 SURN POHL
+1 SEX M
+1 BIRT
+2 DATE 3 FEB 1974
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+1 FAMC @F00002@
+1 FAMS @F00001@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 22:13:27
+0 @F00001@ FAM
+1 HUSB @I00002@
+1 WIFE @I00007@
+1 CHIL @I00001@
+1 CHIL @I00004@
+1 CHIL @I00005@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:02:08
+0 @I00003@ INDI
+1 NAME Jackie /POHL WOJCIK/
+2 GIVN Jackie
+2 SURN POHL WOJCIK
+1 SEX F
+1 BIRT
+2 DATE JUL 1970
+1 FAMC @F00002@
+1 FAMS @F00003@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:01:16
+0 @F00002@ FAM
+1 HUSB @I00008@
+1 WIFE @I00009@
+1 CHIL @I00002@
+1 CHIL @I00003@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:04:48
+0 @I00004@ INDI
+1 NAME Alexandria /POHL/
+2 GIVN Alexandria
+2 SURN POHL
+1 SEX F
+1 BIRT
+2 DATE 24 OCT 2003
+2 PLAC , Saratoga Springs, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.08313
+4 LONG W73.78457
+1 FAMC @F00001@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 22:21:41
+0 @I00005@ INDI
+1 NAME Aidan /POHL/
+2 GIVN Aidan
+2 SURN POHL
+1 SEX M
+1 BIRT
+2 DATE 22 SEP 2009
+2 PLAC , Saratoga Springs, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.08313
+4 LONG W73.78457
+1 FAMC @F00001@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 22:21:30
+0 @I00006@ INDI
+1 NAME John /WOJICK/
+2 GIVN John
+2 SURN WOJICK
+1 SEX M
+1 BIRT Y
+1 FAMS @F00003@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:01:49
+0 @F00003@ FAM
+1 HUSB @I00006@
+1 WIFE @I00003@
+1 CHIL @I00041@
+1 CHIL @I00042@
+1 CHAN
+2 DATE 23 DEC 2025
+3 TIME 18:16:01
+0 @I00007@ INDI
+1 NAME Lenae /MOORE POHL/
+2 GIVN Lenae
+2 SURN MOORE POHL
+1 SEX F
+1 BIRT
+2 DATE 24 APR 1972
+2 PLAC , Saratoga Springs, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.08313
+4 LONG W73.78457
+1 FAMC @F00010@
+1 FAMS @F00001@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 18:01:15
+0 @I00008@ INDI
+1 NAME Bernard Otto III /POHL/
+2 GIVN Bernard, Otto, III
+2 SURN POHL
+1 SEX M
+1 BIRT
+2 DATE 27 JUN 1940
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+2 SOUR @S00001@
+1 DEAT
+2 DATE 9 NOV 2000
+2 PLAC Glenville, Schenectady, New York, United States, , 
+2 NOTE @N00003@
+2 SOUR @S00002@
+1 FAMC @F00004@
+1 FAMS @F00002@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:14:35
+0 @I00009@ INDI
+1 NAME Suzanne /LATHERS POHL/
+2 GIVN Suzanne
+2 SURN LATHERS POHL
+1 SEX F
+1 BIRT
+2 DATE 18 NOV 1944
+1 DEAT
+2 DATE 21 SEP 2022
+2 PLAC Glenville, Schenectady, New York, United States, , 
+1 FAMC @F00009@
+1 FAMS @F00002@
+1 OBJE @M00007@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:51:48
+0 @S00001@ SOUR
+1 TITL https://www.findagrave.com/memorial/64119286/bernard-otto-pohl
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:10:54
+0 @N00003@ NOTE
+1 CONT
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:11:48
+0 @S00002@ SOUR
+1 TEXT
+2 CONT
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:11:48
+0 @I00010@ INDI
+1 NAME Bernard William II /POHL/
+2 GIVN Bernard, William, II
+2 SURN POHL
+1 SEX M
+1 BIRT
+2 DATE 30 OCT 1913
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+1 DEAT
+2 DATE 31 MAR 1996
+1 FAMC @F00005@
+1 FAMS @F00004@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:26:42
+0 @F00004@ FAM
+1 HUSB @I00010@
+1 WIFE @I00011@
+1 CHIL @I00008@
+1 CHIL @I00017@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:59:04
+0 @I00011@ INDI
+1 NAME Olga E. /HOFFMAN POHL/
+2 GIVN Olga, E.
+2 SURN HOFFMAN POHL
+1 SEX F
+1 BIRT
+2 DATE 4 JUN 1913
+1 DEAT
+2 DATE 4 OCT 1990
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+1 NOTE @N00006@
+1 FAMC @F00008@
+1 FAMS @F00004@
+1 OBJE @M00006@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:48:50
+0 @I00012@ INDI
+1 NAME Sherman Julius /POHL/
+2 GIVN Sherman, Julius
+2 SURN POHL
+1 SEX M
+1 BIRT
+2 DATE 21 NOV 1918
+2 OBJE @M00001@
+1 DEAT
+2 DATE 13 DEC 2009
+1 FAMC @F00005@
+1 FAMS @F00006@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:18:52
+0 @F00005@ FAM
+1 HUSB @I00014@
+1 WIFE @I00016@
+1 CHIL @I00010@
+1 CHIL @I00012@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:49:41
+0 @M00001@ OBJE
+1 FILE https://images.findagrave.com/photos/2011/200/72379850_131118164561.jpg?size=photos250
+2 FORM jpg
+2 TITL
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:18:52
+0 @I00013@ INDI
+1 NAME Marion /POHL/
+2 GIVN Marion
+2 SURN POHL
+1 SEX F
+1 BIRT
+2 DATE 18 DEC 1919
+1 DEAT
+2 DATE 8 FEB 2010
+1 FAMS @F00006@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:44:49
+0 @F00006@ FAM
+1 HUSB @I00012@
+1 WIFE @I00013@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:42:18
+0 @I00014@ INDI
+1 NAME Bernard John /POHL/
+2 GIVN Bernard, John
+2 SURN POHL
+1 SEX M
+1 BIRT
+2 DATE 10 APR 1882
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+1 DEAT
+2 DATE 5 JUL 1919
+1 FAMC @F00007@
+1 FAMS @F00005@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:49:41
+0 @I00015@ INDI
+1 NAME Margaretha /NASS POHL/
+2 GIVN Margaretha
+2 SURN NASS POHL
+1 SEX F
+1 BIRT
+2 DATE 15 AUG 1848
+2 PLAC , Kennfus, , , Rheinland-Pfalz, Germany
+3 MAP
+4 LATI N50.08829
+4 LONG E7.02155
+2 NOTE @N00004@
+1 DEAT
+2 DATE 18 APR 1915
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+1 FAMS @F00007@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:19:39
+0 @F00007@ FAM
+1 HUSB @I00018@
+1 WIFE @I00015@
+1 CHIL @I00014@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:19:39
+0 @I00016@ INDI
+1 NAME Genevieve Catherine “Jennie” /THELEN POHL/
+2 GIVN Genevieve, Catherine, “Jennie”
+2 SURN THELEN POHL
+1 SEX F
+1 BIRT
+2 DATE 4 NOV 1888
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+1 DEAT
+2 DATE 4 JAN 1946
+1 FAMS @F00005@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 20:51:49
+0 @I00017@ INDI
+1 NAME Cheryl Kathleen /POHL VAN PATTEN/
+2 GIVN Cheryl, Kathleen
+2 SURN POHL VAN PATTEN
+1 SEX F
+1 BIRT
+2 DATE 3 AUG 1947
+2 PLAC , Niskayuna, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.7798
+4 LONG W73.84568
+1 DEAT
+2 DATE 3 AUG 2011
+2 PLAC , Mesa, , Maricopa, Arizona, United States
+3 MAP
+4 LATI N33.42227
+4 LONG W111.82264
+1 FAMC @F00004@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:02:39
+0 @M00002@ OBJE
+1 FILE https://images.findagrave.com/photos/2022/265/243751330_1594393f-f20f-45e3-b764-a2fb8da524dc.jpeg?size=photos250
+2 FORM jpg
+2 TITL LATHERS POHL, Suzanne (°18 Nov 1944 +21 Sep 2022)
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:50:15
+0 @M00003@ OBJE
+1 FILE https://images.findagrave.com/photos/2022/265/243751330_1594393f-f20f-45e3-b764-a2fb8da524dc.jpeg?size=photos250
+2 FORM jpg
+2 TITL
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:19:16
+0 @N00004@ NOTE Birth location is actually: Kennfus, Cochem-Zell, Rheinland-Palatinate, Prussia (now Kennfus, Cochem-Zell, Rheinland-Pflaz, Germany)
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:17:33
+0 @I00018@ INDI
+1 NAME Johannes (John) Peter Sr. /POHL/
+2 GIVN Johannes, (John), Peter, Sr.
+2 SURN POHL
+1 SEX M
+1 BIRT
+2 DATE 10 NOV 1844
+2 PLAC , Dankerath, , , Rheinland-Pfalz, Germany
+3 MAP
+4 LATI N50.3333
+4 LONG E6.81667
+2 NOTE @N00005@
+1 DEAT
+2 DATE 20 FEB 1934
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+1 FAMS @F00007@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:22:59
+0 @N00005@ NOTE Birth location is actually: Dankerath, Ahrweiler, Rheindland-Palatinate, Prussia (now Dankerath, Ahrweiler, Rheinland-Pfalz, Germany).
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:21:12
+0 @N00006@ NOTE Olga was the first of two children born to the Friedrich and Bertha Hoffman. She was baptized 6 July 1913 at the Deutsche Evangelische Friedens Kirche, in Schenectady.
+1 CONT
+1 CONT She was educated in the Scotia school system and graduated from the Spencer Business School.
+1 CONT
+1 CONT On 10 June 1939, she and Bernard W. Pohl were married at the same church where she was baptized.
+1 CONT
+1 CONT With the birth of her son, Olga retired from the Wallace Department Store where she was a sales clerk in the notions department for 10 years.
+1 CONT
+1 CONT She was active in the community. Most notably, she was a charter member of the East Glenville Fire Department Ladies Auxiliary.
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:26:20
+0 @I00019@ INDI
+1 NAME Otto Friedrich /HOFFMAN/
+2 GIVN Otto, Friedrich
+2 SURN HOFFMAN
+1 SEX M
+1 BIRT
+2 DATE 20 MAR 1915
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+2 NOTE @N00007@
+1 DEAT
+2 DATE 19 FEB 1992
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+2 NOTE @N00009@
+1 NOTE @N00008@
+1 FAMC @F00008@
+1 OBJE @M00005@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:48:28
+0 @F00008@ FAM
+1 HUSB @I00020@
+1 WIFE @I00021@
+1 CHIL @I00011@
+1 CHIL @I00019@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:38:25
+0 @N00007@ NOTE
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:32:13
+0 @N00008@ NOTE Otto Friedrich Hoffman was the son of Friedrich Hoffman and Bertha Emma Recheizer. He was baptized at Friedens Church, Schenectady, 18 April 1915. They lived at 312 Cutler Street. His father died in 1918 and his mother married Carl Walz and the f
+1 CONC amily moved to her husbands farm at 26 Saratoga Road, Glenville. After Carl's death his mother had a new home built at 34 Saratoga Road and Otto lived there for nearly the rest of his life.
+1 CONT
+1 CONT After graduating from Scotia High School, he worked at the American Locomotive Company in the Tool Room for twenty years. When ALCO closed it’s Schenectrady plant, Otto went to work for the Scotia-Glenville School District as a custodian in 1961
+1 CONC . At his retirement in 1977, he was the head custodian of the “Eighth Grade Building,” formerly Scotia High School.
+1 CONT
+1 CONT Otto never married. He enjoyed fishing, the weekly card game, usually pinochle, with his friends, and hosting an annual clam bake for family and friends in his back yard.
+1 CONT
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:32:13
+0 @N00009@ NOTE Gravesite Details
+1 CONT Headstone GPS: lat 42.806300°, lon -73.928491°
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:32:13
+0 @I00020@ INDI
+1 NAME Friedrich /HOFFMAN/
+2 GIVN Friedrich
+2 SURN HOFFMAN
+1 SEX M
+1 BIRT
+2 DATE 30 JUL 1888
+2 PLAC , Kutno, , Kutno County, Łódź Voivodeship, Poland
+3 MAP
+4 LATI N52.23064
+4 LONG E19.36409
+1 DEAT
+2 DATE 23 OCT 1918
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+2 NOTE @N00011@
+1 NOTE @N00010@
+1 FAMS @F00008@
+1 OBJE @M00008@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:51:16
+0 @N00010@ NOTE Friedrich Hoffman was the son of Karol Hoffman and Karll Koziska. He was born in Sojki, in what was at the time the Russian occupied portion of Poland. Today the village is located in the county of Kutno, Lodz province, Poland. As was common at t
+1 CONC hat time, in many of the lands adjoining the eastern border of the German Empire, the area was populated by a large number of ethnic Germans.
+1 CONT
+1 CONT At the age of twenty-four he travelled to Hamburg, Germany and on 12 July 1912 boarded the SS Kaiserin Auguste Victoria, bound for New York City. He arrived at Ellis Island on 22 July 1912. While in the old country he was employed as a farm labor
+1 CONC er. He was going to join his cousin, Friedrich Keller* already living in Schenectady, NY. After arriving in Schenectady he worked at the General Electric Company as an iron chipper in the foundry department and lived at 1010 Strong Street.
+1 CONT
+1 CONT At some point shortly after he arrived in Schenectady, he met Bertha Recheizer, whom he had known from home since their two villages were only about two miles apart and the fact that they were "shirt-tail" relations. On 6 September 1912, Bertha a
+1 CONC nd Friedrich were married at Friedens Church in Schenectady. They had two children: Olga Emma and Otto Friedrich. They resided at 312 Cutler Street, Schenectady.
+1 CONT
+1 CONT On 23 October 1918, at the early age of 30, Friedrich died. Frederick died of influenza during the 1918 pandemic. He was buried in Vale Cemetery, Schenectady.
+1 CONT
+1 CONT * Friedrich Keller is a nephew of his future wife’s mother, Christine Keller.
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:38:25
+0 @N00011@ NOTE Gravesite Details
+1 CONT Headstone GPS: lat 42.806285°, lon -73.928491°
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:38:25
+0 @I00021@ INDI
+1 NAME Bertha Emma /RECHEIZER WALZ/
+2 GIVN Bertha, Emma
+2 SURN RECHEIZER WALZ
+1 SEX F
+1 BIRT
+2 DATE 9 FEB 1890
+2 PLAC , Kutno, , Kutno County, Łódź Voivodeship, Poland
+3 MAP
+4 LATI N52.23064
+4 LONG E19.36409
+1 DEAT
+2 DATE 6 FEB 1954
+1 OCCU Porcelain Worker
+2 PLAC , Schenectady, , Schenectady, New York, United States
+3 MAP
+4 LATI N42.81424
+4 LONG W73.93957
+2 NOTE @N00012@
+1 NOTE @N00013@
+1 FAMS @F00008@
+1 OBJE @M00004@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:45:42
+0 @N00012@ NOTE At GE Schenectady
+1 CONT
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:44:07
+0 @M00004@ OBJE
+1 FILE Users/drew/Downloads/Ancestors/BerthaEmmaRecheizerWalz.jpg
+2 FORM jpg
+2 TITL Multimedia
+1 CHAN
+2 DATE 23 DEC 2025
+3 TIME 18:35:19
+0 @N00013@ NOTE Bertha Emma was the third child of Friedrich Recheizer and Christina Keller Recheizer. She was born in Kozia Góra, in what was at the time the Russian occupied portion of Poland. Today the village is located in the county of Kutno, province of Łó
+1 CONC dź, Poland. As was common in many of the lands to the east of the German Empire, the area at the time was populated by a large number of "ethnic" Germans. Her gravestone indicates the year of her birth as 1890, but her birth records of the Evange
+1 CONC lical-Augsburg Church in Kutno, indicate that she was actually born in 1889.
+1 CONT
+1 CONT At the age of twenty-one she travelled to Hamburg, Germany and on 17 November 1911 boarded the SS Patricia, bound for New York City. She arrived at Ellis Island on 1 December 1911. She was traveling with her sister Henrietta Recheizer Baum and ne
+1 CONC phew A. Otto Baum. They were going to join their brother Adolf Recheizer and Henrietta’s husband Ludwig Baum, already living in Schenectady, NY. Early on, before she got married Bertha worked at the General Electric Company as a porcelain worker.
+1 CONT
+1 CONT At some point shortly after she arrived in Schenectady, she met Friedrich Hoffman, whom she knew from home, since their two villages were only about two miles apart and the fact that they were "shirt-tail" relations. On 6 September 1912, Bertha a
+1 CONC nd Friedrich were married at Friedens Evangelical and Reformed Church in Schenectady. They had two children: Olga Emma and Otto Friedrich. They resided at 312 Cutler Street, Schenectady. On 23 October 1918, at the early age of 30, Friedrich died.
+1 CONT
+1 CONT Bertha married Carl Walz on 14 October 1922 at Friedens. She and her children moved to his farm at 26 Saratoga Road, in Glenville, NY. The following August she had her third child, William August. Less than two years later Carl died. Life was dif
+1 CONC ficult as a single woman raising three children and running the farm. She had learned the art of brewing from Carl and during prohibition, of the 1920s, and the depression, of the 1930s, she supplemented the family income with the sale of her hom
+1 CONC e brew. During the times when she was actually brewing the children were sent to her sister Jetta's, or to her brother Adolf's, "just in case." Over time she also sold off parts of the farm for housing lots and a portion of the Schenectady Count
+1 CONC y Airport. She held the mortgages for many of her neighbors. Shortly after Carl’s death she had a new house built at 34 Saratoga Road, where she lived until her death.
+1 CONT
+1 CONT Bertha died 6 February 1954, after having a stroke at home and being transported to St. Clare’s Hospital in Schenectady. She was buried 10 February in Vale Cemetery, Schenectady, next to both of her husbands.
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:45:23
+0 @M00005@ OBJE
+1 FILE Users/drew/Downloads/Ancestors/ottoFHoffmangrown.jpg
+2 FORM jpg
+2 TITL
+1 CHAN
+2 DATE 23 DEC 2025
+3 TIME 18:35:19
+0 @M00006@ OBJE
+1 FILE Users/drew/Downloads/Ancestors/grossmutterOlga.jpg
+2 FORM jpg
+2 TITL
+1 CHAN
+2 DATE 23 DEC 2025
+3 TIME 18:35:19
+0 @M00007@ OBJE
+1 FILE Users/drew/Downloads/Ancestors/Oma.jpeg
+2 FORM jpeg
+2 TITL
+1 CHAN
+2 DATE 23 DEC 2025
+3 TIME 18:35:19
+0 @M00008@ OBJE
+1 FILE Users/drew/Downloads/Ancestors/FriedrichHoffman.jpg
+2 FORM jpg
+2 TITL
+1 CHAN
+2 DATE 23 DEC 2025
+3 TIME 18:35:19
+0 @I00022@ INDI
+1 NAME Guy Richard /LATHERS/
+2 GIVN Guy, Richard
+2 SURN LATHERS 
+1 SEX M
+1 BIRT
+2 DATE 1 AUG 1914
+1 DEAT
+2 DATE 2 JUL 2000
+2 NOTE @N00014@
+1 NOTE @N00015@
+1 FAMS @F00009@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:53:41
+0 @F00009@ FAM
+1 HUSB @I00022@
+1 WIFE @I00023@
+1 CHIL @I00009@
+1 CHIL @I00024@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:55:19
+0 @N00014@ NOTE Burial:
+1 CONT Sweetman Cemetery
+1 CONT Charlton, Saratoga County, New York, USA
+1 CONT
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:53:25
+0 @N00015@ NOTE SK3 US Navy
+1 CONT World War II
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:53:35
+0 @I00023@ INDI
+1 NAME Dorothy J /VEDDER LATHERS/
+2 GIVN Dorothy, J
+2 SURN VEDDER LATHERS
+1 SEX F
+1 BIRT
+2 DATE 26 AUG 1921
+1 DEAT
+2 DATE 30 AUG 2011
+2 NOTE @N00016@
+1 FAMS @F00009@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:55:08
+0 @N00016@ NOTE daughter of Claude and Bessie Vedder
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:55:08
+0 @I00024@ INDI
+1 NAME Debbie /LATHERS POHL/
+2 GIVN Debbie
+2 SURN LATHERS POHL
+1 SEX F
+1 BIRT Y
+1 FAMC @F00009@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 21:55:24
+0 @I00025@ INDI
+1 NAME Melissa G. /MOORE/
+2 GIVN Melissa, G.
+2 SURN MOORE
+1 SEX F
+1 BIRT
+2 DATE 18 AUG 1974
+2 PLAC , Saratoga Springs, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.08313
+4 LONG W73.78457
+1 DEAT
+2 DATE 28 MAR 2018
+1 FAMC @F00010@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 22:13:15
+0 @F00010@ FAM
+1 HUSB @I00028@
+1 WIFE @I00029@
+1 CHIL @I00007@
+1 CHIL @I00025@
+1 CHIL @I00026@
+1 CHIL @I00030@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 22:20:29
+0 @I00026@ INDI
+1 NAME Joe /MOORE/
+2 GIVN Joe
+2 SURN MOORE
+1 SEX M
+1 BIRT
+2 DATE 24 DEC 1976
+2 PLAC , Saratoga Springs, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.08313
+4 LONG W73.78457
+1 DEAT
+2 DATE 23 OCT 2001
+2 PLAC , Floyd, , Floyd, Virginia, United States
+3 MAP
+4 LATI N36.93149
+4 LONG W80.36255
+1 FAMC @F00010@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 22:13:04
+0 @I00027@ INDI
+1 NAME Rebecca /MOORE LLOYD/
+2 GIVN Rebecca
+2 SURN MOORE LLOYD
+1 SEX F
+1 BIRT
+2 DATE 12 DEC 1978
+1 FAMC @F00011@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 22:15:06
+0 @F00011@ FAM
+1 CHIL @I00027@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 22:15:23
+0 @I00028@ INDI
+1 NAME Ronald "Buck" /MOORE/
+2 GIVN Ronald, "Buck"
+2 SURN MOORE
+1 SEX M
+1 BIRT
+2 DATE 20 APR 1940
+1 FAMS @F00010@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 22:17:11
+0 @I00029@ INDI
+1 NAME Joan /HASKELL MOORE/
+2 GIVN Joan
+2 SURN HASKELL MOORE
+1 SEX F
+1 BIRT
+2 DATE 8 OCT 1937
+1 FAMC @F00012@
+1 FAMS @F00010@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 18:01:25
+0 @I00030@ INDI
+1 NAME Rebecca /MOORE LLOYD/
+2 GIVN Rebecca
+2 SURN MOORE LLOYD
+1 SEX F
+1 BIRT
+2 DATE 24 DEC 1978
+2 PLAC , Saratoga Springs, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.08313
+4 LONG W73.78457
+1 FAMC @F00010@
+1 CHAN
+2 DATE 11 NOV 2025
+3 TIME 22:21:18
+0 @I00031@ INDI
+1 NAME Cecil A /HASKELL/
+2 GIVN Cecil, A
+2 SURN HASKELL
+1 SEX M
+1 BIRT
+2 DATE 1906
+2 PLAC New York, , , , , 
+1 DEAT
+2 DATE 1974
+2 PLAC , Ballston Spa, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.00091
+4 LONG W73.84901
+1 FAMC @F00013@
+1 FAMS @F00012@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:46:10
+0 @F00012@ FAM
+1 HUSB @I00031@
+1 WIFE @I00033@
+1 CHIL @I00029@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:29:41
+0 @I00032@ INDI
+1 NAME Rose M /BROWER HASKELL/
+2 GIVN Rose, M
+2 SURN BROWER HASKELL
+1 SEX F
+1 BIRT
+2 DATE 1886
+2 PLAC , Milton Center, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.04091
+4 LONG W73.88985
+1 DEAT
+2 DATE 16 JUN 1954
+1 FAMC @F00015@
+1 FAMS @F00013@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 18:01:55
+0 @F00013@ FAM
+1 HUSB @I00034@
+1 WIFE @I00032@
+1 CHIL @I00031@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:32:43
+0 @I00033@ INDI
+1 NAME Lila B /GAY HASKELL/
+2 GIVN Lila, B
+2 SURN GAY HASKELL 
+1 SEX F
+1 BIRT
+2 DATE 1974
+1 FAMC @F00014@
+1 FAMS @F00012@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 18:01:36
+0 @I00034@ INDI
+1 NAME Cecil /HASKELL/
+2 GIVN Cecil
+2 SURN HASKELL
+1 SEX M
+1 BIRT
+2 DATE 1886
+1 DEAT
+2 DATE 16 JAN 1954
+1 FAMS @F00013@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:34:02
+0 @I00035@ INDI
+1 NAME George /GAY/
+2 GIVN George
+2 SURN GAY
+1 SEX M
+1 BIRT
+2 DATE 1874
+2 PLAC , Lake George, , Warren, New York, United States
+3 MAP
+4 LATI N43.60192
+4 LONG W73.57946
+1 DEAT
+2 DATE SEP 1952
+2 PLAC , Schuylerville, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.10008
+4 LONG W73.58178
+2 NOTE @N00017@
+1 FAMS @F00014@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:40:52
+0 @F00014@ FAM
+1 HUSB @I00035@
+1 WIFE @I00036@
+1 CHIL @I00033@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:41:12
+0 @N00017@ NOTE Funeral services for George Gay, former resident of Schuylerville, will be conducted today at 2 P. M. at the Closson Funeral Home here. The Rev. Howard M. Hills, pastor of the Methodist Church, will officiate. Interment will be in Prospect Hill C
+1 CONC emetery.
+1 CONT
+1 CONT Cemetery records: George Gay, born Lake George NY, age 77, residence Ballston Spa NY, interment Oct. 1, 1952, Closson funeral home, lot 243A.
+1 CONT
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:40:39
+0 @I00036@ INDI
+1 NAME Nora /CHASE GAY/
+2 GIVN Nora
+2 SURN CHASE GAY
+1 SEX F
+1 BIRT
+2 DATE 1877
+1 DEAT
+2 DATE 3 JAN 1943
+2 PLAC , Schuylerville, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.10008
+4 LONG W73.58178
+2 NOTE @N00018@
+1 FAMS @F00014@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 18:01:43
+0 @N00018@ NOTE Schuylerville—Mrs. George Gay, 66, died yesterday at 10 a.m. after a long illness. Mrs. Gay was a member of the Methodist Church. Survivors are her husband, two sons, Albert Gay, Greenfield Center, and Harold Gay, Saratoga Springs; two daughters
+1 CONC , Mrs. Lila Haskell, Ballston Spa, and Mrs. Frank DeFabio, Schuylerville. The funeral will be held Wednesday at 2 p.m. at the residence on Liberty St. The Rev. H. Allen Cooper, pastor of the Methodist Church, will officiate. Burial will be in Pro
+1 CONC spect Hill Cemetery.
+1 CONT
+1 CONT Cemetery records: Nora Gay, interment Jan. 6, 1943, Closson funeral home, in vault for lot 243A.
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:43:22
+0 @I00037@ INDI
+1 NAME Thomas J. /BROWER/
+2 GIVN Thomas, J.
+2 SURN BROWER
+1 SEX M
+1 BIRT
+2 DATE 1858
+2 PLAC , Saratoga, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.10738
+4 LONG W73.8639
+1 DEAT
+2 DATE 2 APR 1922
+2 NOTE @N00019@
+1 FAMS @F00015@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:50:55
+0 @F00015@ FAM
+1 HUSB @I00037@
+1 WIFE @I00038@
+1 CHIL @I00032@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:50:55
+0 @N00019@ NOTE Monday, 3 Apr 1922
+1 CONT
+1 CONT BALLSTON SPA--Thomas J. Brower, aged sixty four years, died yesterday [2 Apr] morning at 8:30 o'clock at his home on Hannum Street [Ballston Spa]. He is survived by his wife; four daughters, Mrs. Fred Haskell, Mrs. O. V. Sawdey of Canandaigua, Mr
+1 CONC s. Thomas Peck and Mrs. Fred Robinson of this village;
+1 CONT three sons, Thomas C., Alfred and Herman, all of this village and three brothers; Andrew and William of Ballston Spa and Samuel of Amsterdam. The funeral will take place tomorrow afternoon at 2 o'lock at Christ Church, the Rev. John A. Howell off
+1 CONC iciating. Burial will be in the village cemetery.
+1 CONT
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:50:34
+0 @I00038@ INDI
+1 NAME Francelia S. /BROWER FITZGERALD/
+2 GIVN Francelia, S.
+2 SURN BROWER FITZGERALD
+1 SEX F
+1 BIRT
+2 DATE MAY 1870
+1 DEAT
+2 DATE 9 JUL 1958
+2 PLAC , Ballston Spa, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.00091
+4 LONG W73.84901
+2 NOTE @N00020@
+1 FAMC @F00016@
+1 FAMS @F00015@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:54:51
+0 @N00020@ NOTE The Saratogian, Saratoga Springs, N. Y.
+1 CONT Friday, 11 Jul 1958
+1 CONT
+1 CONT BALLSTON SPA-Funeral services will be conducted Saturday [12 Jul] at 2 p.m. at the Guertin Funeral Home for Mrs. Francelia Swift, 88 of 11 Malta Ave., who died Wednesday [9 Jul] at her home.
+1 CONT
+1 CONT Born in the Town of Milton, Mrs. Swift had been a lifelong resident of the Ballston Area.
+1 CONT
+1 CONT Survivors include her husband John Swift; three sons, Thomas Brower, Alfred Brower and Herman Brower, all of Ballston Spa; two daughters, Mrs. Ora Saudey of Palmira and Mrs. Fred [Louise] Robinson, Ballston Spa and several nieces and nephews.
+1 CONT
+1 CONT The Rev. Donald Walk, rector of Christ Episcopal Church will officiate at the services, burial will be in the Ballston Village Cemetery. The funeral home will be open tonight after 7.
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:54:20
+0 @I00039@ INDI
+1 NAME Alfred M. /FITZGERALD/
+2 GIVN Alfred, M.
+2 SURN FITZGERALD
+1 SEX M
+1 BIRT
+2 DATE OCT 1841
+2 PLAC , Saratoga, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.10738
+4 LONG W73.8639
+1 DEAT
+2 DATE 8 APR 1915
+2 PLAC , Ballston Spa, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.00091
+4 LONG W73.84901
+2 NOTE @N00021@
+1 NOTE @N00022@
+1 FAMS @F00016@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:57:37
+0 @F00016@ FAM
+1 HUSB @I00039@
+1 WIFE @I00040@
+1 CHIL @I00038@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:57:37
+0 @N00021@ NOTE Ballston Spa—Alfred M. Fitzgerald died early this morning [8 Apr] at his home on North Street aged seventy-four years. He was a veteran of the Civil War.
+1 CONT
+1 CONT Besides his widow he leaves five sons and two daughters, John, Oscar, Alfred, Rufus and Fred Fitzgerald, Mrs. Thomas [Francelia] Brower and Mrs. Warren [Jane] Robinson, all of this village.
+1 CONT
+1 CONT Funeral services will be held at his late residence on Monday morning at ten o'clock, Rev. Charles W. Briggs officiating. Interment at North Milton Cemetery.
+1 CONT
+1 CONT The Saratogian (Saratoga Springs, NY), Thurs. 8 Apr 1915, p. 6
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:56:37
+0 @N00022@ NOTE Enlisted, May 7, 1861, at Saratoga, to serve two years; mustered in as private, Co. F, June 1, 1861; mustered out with company, June 18,1863, at Albany, N. Y
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:57:15
+0 @I00040@ INDI
+1 NAME Louisa /FITZGERALD/
+2 GIVN Louisa
+2 SURN FITZGERALD
+1 SEX F
+1 BIRT
+2 DATE 14 MAR 1843
+2 PLAC , Ballston Spa, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.00091
+4 LONG W73.84901
+1 DEAT
+2 DATE 19 FEB 1920
+2 PLAC , Ballston Spa, , Saratoga, New York, United States
+3 MAP
+4 LATI N43.00091
+4 LONG W73.84901
+2 NOTE @N00023@
+1 FAMS @F00016@
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:59:13
+0 @N00023@ NOTE Ballston Spa Daily Journal, Ballston Spa, N. Y. Friday 20 Feb 1920
+1 CONT
+1 CONT Mrs. Louisa Fitzgerald, widow of the late Alfred Fitzgerald, died on Thursday afternoon [19 Feb] at 5:45 o'clock at her home on John Street, aged 76 years. She was born in Milton, March 14, 1843. She had been ill about a week.
+1 CONT
+1 CONT She is survived by two daughters, Mrs. Thomas [Francelia] Brower and Mrs. Warren [Jane] Robison and five sons, John, Oscar, Alfred, Rufus and Frederick, all of Ballston Spa.
+1 CONT
+1 CONT Funeral on Saturday at 2 p.m. at her late residence, the Rev. John M. Howell to officiate.
+1 CONT ********
+1 CONT
+1 CONT Per New York Death Index Certificate #15579
+1 CONT Louisa Fitzgerald died 19 Feb 1910 at Ballston Spa, Saratoga County
+1 CONT
+1 CONT Researched and transcribed by Bill Preston contributor #47695598
+1 CHAN
+2 DATE 12 NOV 2025
+3 TIME 17:59:13
+0 @I00041@ INDI
+1 NAME Jenna /WOJICK/
+2 GIVN Jenna
+2 SURN WOJICK
+1 SEX F
+1 BIRT
+2 DATE 23 MAR 2001
+1 FAMC @F00003@
+1 CHAN
+2 DATE 23 DEC 2025
+3 TIME 18:15:32
+0 @I00042@ INDI
+1 NAME Jillian /WOJICK/
+2 GIVN Jillian
+2 SURN WOJICK
+1 SEX F
+1 BIRT
+2 DATE 31 DEC 2003
+1 FAMC @F00003@
+1 CHAN
+2 DATE 23 DEC 2025
+3 TIME 18:16:21
+0 TRLR
